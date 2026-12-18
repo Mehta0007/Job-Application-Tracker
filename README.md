@@ -115,8 +115,8 @@ This project required solving real issues typically hidden in tutorials:
 Clone repository:
 
 ```bash
-git clone https://github.com/your-username/job-application-tracker.git
-cd job-application-tracker
+git clone https://github.com/Mehta0007/Job-Application-Tracker.git
+cd Job-Application-Tracker
 ```
 
 Install dependencies:
